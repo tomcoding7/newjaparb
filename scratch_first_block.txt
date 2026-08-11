@@ -1,0 +1,29 @@
+Total blocks: 22
+
+--- FIRST PRODUCT BLOCK ---
+>
+                <div class="Product__image">                    <a
+                        class="Product__imageLink js-browseHistory-add js-rapid-override"
+                        data-auction-id="m1240426306"
+                        data-auction-category="2084317608"
+                        data-auction-title="ポケモンカード　 光輪の超魔神フーパ　 入場者特典　155/xy-p"
+                        data-auction-img="https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/user/3f97a3bfd85a8d6666536abf4ca1b2fdf0e43ac6a22e9b7a6afc575b9ea46baf/i-img1200x675-178643190022005nw8tf25.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200"
+                        data-auction-price="3000"
+                        data-auction-isflea=""
+                        data-auction-isfreeshipping=""
+                        href="https://auctions.yahoo.co.jp/jp/auction/m1240426306"
+                        target="_blank"
+                         data-cl-params="_cl_vmodule:sfdu;_cl_link:ic;_cl_position:1;sfst:now;cpsf:180;bnpsf:;cpsft:1;bnpsft:;fs:;atax:0;arbn:;catid:2084317608;cid:m1240426306;st:1786431901;end:1786885501;prat:0;op:;ctlgid:a03fd588e5;grat:98.7;ppstr:;cprate:;seltyp:0;apprsl:1;best:;flm:0;fbcp:1;" 
+                        rel="noopener"
+                    >
+                                                    <img class="Product__imageData" src="https://auc-pctr.c.yimg.jp/i/auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0208/user/3f97a3bfd85a8d6666536abf4ca1b2fdf0e43ac6a22e9b7a6afc575b9ea46baf/i-img1200x675-178643190022005nw8tf25.jpg?pri=l&w=300&h=300&up=0&nf_src=sy&nf_path=images/auc/pc/top/image/1.0.3/na_170x170.png&nf_st=200" width="134" height="75" alt="ポケモンカード　 光輪の超魔神フーパ　 入場者特典　155/xy-p">
+                                            <div class="Product__iconWrap">
+                                                    <span class="Product__icon Product__icon--bidPromotion">10%対象</span>
+                                                                            <span class="Product__icon">鑑定付き</span>
+                                            </div>
+                    </a>
+                                                                                                        <div class="Product__button js-watch-button notlogin">
+                                    <a class="Button Button--watch is-off cl-noclick-log js-auc-ya-event"
+                                        rel="nofollow"
+
+URLs in block: ['https://auctions.yahoo.co.jp/jp/auction/m1240426306']

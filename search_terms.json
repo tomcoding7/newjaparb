@@ -1,0 +1,1109 @@
+[
+  {
+    "english_label": "Blue Eyes LOB",
+    "japanese_query": "青眼の白龍 初期",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%9D%92%E7%9C%BC%E3%81%AE%E7%99%BD%E9%BE%8D%20%E5%88%9D%E6%9C%9F/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "high"
+  },
+  {
+    "english_label": "Hoopa 155",
+    "japanese_query": "フーパ 155/XY-P",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%95%E3%83%BC%E3%83%91%20155/XY-P/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "high"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Asia",
+    "japanese_query": "遊戯王 アジア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%82%A2%E3%82%B8%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "high"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! English",
+    "japanese_query": "遊戯王 英語 ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E8%8B%B1%E8%AA%9E%20/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "high"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! LOB",
+    "japanese_query": "遊戯王 lob",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20lob/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "high"
+  },
+  {
+    "english_label": "Hoopa",
+    "japanese_query": "フーパ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%95%E3%83%BC%E3%83%91/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Digimon",
+    "japanese_query": "デジモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Chopper Figure",
+    "japanese_query": "チョッパー フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%81%E3%83%A7%E3%83%83%E3%83%91%E3%83%BC%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Kagurabachi vol 1",
+    "japanese_query": "カグラバチ 1巻",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81%201%E5%B7%BB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece 1st ed",
+    "japanese_query": "ワンピース 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece vol 1 1st",
+    "japanese_query": "ONE PIECE 1巻 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/ONE%20PIECE%201%E5%B7%BB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Super Smash Bros",
+    "japanese_query": "大乱闘スマッシュブラザーズ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%A4%A7%E4%B9%B1%E9%97%98%E3%82%B9%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%96%E3%83%A9%E3%82%B6%E3%83%BC%E3%82%BA/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Naruto cards",
+    "japanese_query": "ナルト カード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%8A%E3%83%AB%E3%83%88%20%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece AR",
+    "japanese_query": "ワンピース AR",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20AR/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece Cards",
+    "japanese_query": "ワンピース カード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Weekly Shonen Jump WJMP",
+    "japanese_query": "週刊少年ジャンプ 懸賞",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%80%B1%E5%88%8A%E5%B0%91%E5%B9%B4%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E6%87%B8%E8%B3%9E/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "DB 1ST Ed Manga",
+    "japanese_query": "ドラゴンボール 1巻 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%201%E5%B7%BB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "JJK Vol 1 1st",
+    "japanese_query": "呪術廻戦 1巻 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6%201%E5%B7%BB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "BGS Manga",
+    "japanese_query": "BGS 漫画 鑑定",
+    "buyee_url": "https://buyee.jp/item/search/query/BGS%20%E6%BC%AB%E7%94%BB%20%E9%91%91%E5%AE%9A/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Naruto 1st ed",
+    "japanese_query": "NARUTO ナルト 1巻 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/NARUTO%20%E3%83%8A%E3%83%AB%E3%83%88%201%E5%B7%BB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "P 033 Luffy",
+    "japanese_query": "ルフィ P-033",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AB%E3%83%95%E3%82%A3%20P-033/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece Carddass",
+    "japanese_query": "ワンピース カードダス",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9%20%E3%82%AB%E3%83%BC%E3%83%89%E3%83%80%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "WSJ Demon",
+    "japanese_query": "ジャンプ 鬼滅の刃 懸賞",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%20%E6%87%B8%E8%B3%9E/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "WSJ Kagurabachi",
+    "japanese_query": "ジャンプ カグラバチ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Kagurabachi",
+    "japanese_query": "カグラバチ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%AB%E3%82%B0%E3%83%A9%E3%83%90%E3%83%81/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Demon Slayer 1st",
+    "japanese_query": "鬼滅の刃 1巻 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83%201%E5%B7%BB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Naruto Shonen Jump",
+    "japanese_query": "ナルト 少年ジャンプ 抽プレ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%8A%E3%83%AB%E3%83%88%20%E5%B0%91%E5%B9%B4%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E6%8A%BD%E3%83%97%E3%83%AC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "VJMP",
+    "japanese_query": "Vジャンプ 付録",
+    "buyee_url": "https://buyee.jp/item/search/query/V%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E4%BB%98%E9%8C%B2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Weekly JJK",
+    "japanese_query": "呪術廻戦 本誌 切り抜き",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6%20%E6%9C%AC%E8%AA%8C%20%E5%88%87%E3%82%8A%E6%8A%9C%E3%81%8D/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dragon Ball 1st Edition",
+    "japanese_query": "ドラゴンボール 初版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E5%88%9D%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "One Piece",
+    "japanese_query": "ワンピース",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AF%E3%83%B3%E3%83%94%E3%83%BC%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Limit Over",
+    "japanese_query": "リミットオーバー",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AA%E3%83%9F%E3%83%83%E3%83%88%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Naruto vol 1",
+    "japanese_query": "NARUTO 1巻",
+    "buyee_url": "https://buyee.jp/item/search/query/NARUTO%201%E5%B7%BB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Neo Premium File 2",
+    "japanese_query": "ネオプレミアムファイル2",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%8D%E3%82%AA%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Figure",
+    "japanese_query": "フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Rush Duel",
+    "japanese_query": "ラッシュデュエル",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Over Rush Pack",
+    "japanese_query": "オーバーラッシュパック",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%AA%E3%83%BC%E3%83%90%E3%83%BC%E3%83%A9%E3%83%83%E3%82%B7%E3%83%A5%E3%83%91%E3%83%83%E3%82%AF/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dark Magician Girl",
+    "japanese_query": "ブラック・マジシャン・ガール",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9E%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%BB%E3%82%AC%E3%83%BC%E3%83%AB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Magi Magician Girl",
+    "japanese_query": "マギマギ・マジシャン・ガール",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9E%E3%82%AE%E3%83%9E%E3%82%AE%E3%83%BB%E3%83%9E%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3%E3%83%BB%E3%82%AC%E3%83%BC%E3%83%AB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Creator of Light",
+    "japanese_query": "創造神ホルアクティ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%89%B5%E9%80%A0%E7%A5%9E%E3%83%9B%E3%83%AB%E3%82%A2%E3%82%AF%E3%83%86%E3%82%A3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Kirby Nendoroid",
+    "japanese_query": "ねんどろいど カービィ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%81%AD%E3%82%93%E3%81%A9%E3%82%8D%E3%81%84%E3%81%A9%20%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Nendoroid",
+    "japanese_query": "ねんどろいど",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%81%AD%E3%82%93%E3%81%A9%E3%82%8D%E3%81%84%E3%81%A9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dukemon",
+    "japanese_query": "デュークモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%87%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon Figure",
+    "japanese_query": "ポケモン フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Figures",
+    "japanese_query": "遊戯王 フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dragon Ball Figures",
+    "japanese_query": "ドラゴンボール フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yugioh starter",
+    "japanese_query": "遊戯王 スターターボックス",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Ichiban Kuji",
+    "japanese_query": "一番くじ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E4%B8%80%E7%95%AA%E3%81%8F%E3%81%98/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Game Boy Color",
+    "japanese_query": "ゲームボーイカラー",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B2%E3%83%BC%E3%83%A0%E3%83%9C%E3%83%BC%E3%82%A4%E3%82%AB%E3%83%A9%E3%83%BC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon Starter Pack",
+    "japanese_query": "ポケモンカード スターターパック",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC%E3%83%91%E3%83%83%E3%82%AF/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "V series cards",
+    "japanese_query": "Vジャンプ プロモ",
+    "buyee_url": "https://buyee.jp/item/search/query/V%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97%20%E3%83%97%E3%83%AD%E3%83%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Demon Slayer",
+    "japanese_query": "鬼滅の刃",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%AC%BC%E6%BB%85%E3%81%AE%E5%88%83/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dragon Ball",
+    "japanese_query": "ドラゴンボール",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "DBZ Shikishi",
+    "japanese_query": "ドラゴンボール 色紙",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E8%89%B2%E7%B4%99/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon cards",
+    "japanese_query": "ポケモンカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Weiss schwarz",
+    "japanese_query": "ヴァイスシュヴァルツ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%B4%E3%82%A1%E3%82%A4%E3%82%B9%E3%82%B7%E3%83%A5%E3%83%B4%E3%82%A1%E3%83%AB%E3%83%84/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon English",
+    "japanese_query": "英語 ポケモンカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E8%8B%B1%E8%AA%9E%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon Center Promo",
+    "japanese_query": "ポケモンセンター プロモ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E3%83%97%E3%83%AD%E3%83%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon Box",
+    "japanese_query": "ポケモンカード 未開封BOX",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%20%E6%9C%AA%E9%96%8B%E5%B0%81BOX/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Promo Pokemon cards",
+    "japanese_query": "ポケモンカード プロモ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%20%E3%83%97%E3%83%AD%E3%83%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokémon fan club",
+    "japanese_query": "ポケモンファンクラブ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3%E3%82%AF%E3%83%A9%E3%83%96/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yugioh Ultimate",
+    "japanese_query": "遊戯王 レリーフ アルティメット",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%83%AC%E3%83%AA%E3%83%BC%E3%83%95%20%E3%82%A2%E3%83%AB%E3%83%86%E3%82%A3%E3%83%A1%E3%83%83%E3%83%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "DBZ",
+    "japanese_query": "ドラゴンボールZ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%ABZ/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yugioh Bulk Sale",
+    "japanese_query": "遊戯王 引退 まとめ売り",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E5%BC%95%E9%80%80%20%E3%81%BE%E3%81%A8%E3%82%81%E5%A3%B2%E3%82%8A/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Rayquaza",
+    "japanese_query": "レックウザ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AC%E3%83%83%E3%82%AF%E3%82%A6%E3%82%B6/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Exodia",
+    "japanese_query": "封印されしエクゾディア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%B0%81%E5%8D%B0%E3%81%95%E3%82%8C%E3%81%97%E3%82%A8%E3%82%AF%E3%82%BE%E3%83%87%E3%82%A3%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Nintendo NFS",
+    "japanese_query": "非売品 任天堂",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%9D%9E%E5%A3%B2%E5%93%81%20%E4%BB%BB%E5%A4%A9%E5%A0%82/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Unused Walkman",
+    "japanese_query": "未使用 ウォークマン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E6%9C%AA%E4%BD%BF%E7%94%A8%20%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%9E%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "labubu",
+    "japanese_query": "LABUBU ラブブ",
+    "buyee_url": "https://buyee.jp/item/search/query/LABUBU%20%E3%83%A9%E3%83%96%E3%83%96/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Detective Pikachu",
+    "japanese_query": "名探偵ピカチュウ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%90%8D%E6%8E%A2%E5%81%B5%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Ash Greninja",
+    "japanese_query": "サトシゲッコウガ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B5%E3%83%88%E3%82%B7%E3%82%B2%E3%83%83%E3%82%B3%E3%82%A6%E3%82%AC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon Neo",
+    "japanese_query": "ポケモンカード Neo",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%20Neo/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Poncho Pikachu",
+    "japanese_query": "ポンチョを着たピカチュウ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%83%B3%E3%83%81%E3%83%A7%E3%82%92%E7%9D%80%E3%81%9F%E3%83%94%E3%82%AB%E3%83%81%E3%83%A5%E3%82%A6/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Munch promos",
+    "japanese_query": "ムンク展 ポケモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%A0%E3%83%B3%E3%82%AF%E5%B1%95%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Sony Walkman",
+    "japanese_query": "ソニー ウォークマン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%BD%E3%83%8B%E3%83%BC%20%E3%82%A6%E3%82%A9%E3%83%BC%E3%82%AF%E3%83%9E%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Ultraman",
+    "japanese_query": "ウルトラマン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%A6%E3%83%AB%E3%83%88%E3%83%A9%E3%83%9E%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Eevee",
+    "japanese_query": "イーブイ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%A4%E3%83%BC%E3%83%96%E3%82%A4/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Charizard Card",
+    "japanese_query": "リザードン ポケモンカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AA%E3%82%B6%E3%83%BC%E3%83%89%E3%83%B3%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Promo credits",
+    "japanese_query": "プロモカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%97%E3%83%AD%E3%83%A2%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Unopened card",
+    "japanese_query": "未開封 パック 絶版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E6%9C%AA%E9%96%8B%E5%B0%81%20%E3%83%91%E3%83%83%E3%82%AF%20%E7%B5%B6%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Limited edition fig",
+    "japanese_query": "限定 フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%99%90%E5%AE%9A%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon stuffed toy",
+    "japanese_query": "ポケモン ぬいぐるみ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%81%AC%E3%81%84%E3%81%90%E3%82%8B%E3%81%BF/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dungeon dice",
+    "japanese_query": "ダンジョンダイスモンスターズ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%80%E3%82%A4%E3%82%B9%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "solo leveling",
+    "japanese_query": "俺だけレベルアップな件",
+    "buyee_url": "https://buyee.jp/item/search/query/%E4%BF%BA%E3%81%A0%E3%81%91%E3%83%AC%E3%83%99%E3%83%AB%E3%82%A2%E3%83%83%E3%83%97%E3%81%AA%E4%BB%B6/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Jujutsu",
+    "japanese_query": "呪術廻戦",
+    "buyee_url": "https://buyee.jp/item/search/query/%E5%91%AA%E8%A1%93%E5%BB%BB%E6%88%A6/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Kirby",
+    "japanese_query": "星のカービィ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E6%98%9F%E3%81%AE%E3%82%AB%E3%83%BC%E3%83%93%E3%82%A3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Itajaga Dragon Ball",
+    "japanese_query": "ドラゴンボール イタジャガ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E3%82%A4%E3%82%BF%E3%82%B8%E3%83%A3%E3%82%AC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokémon",
+    "japanese_query": "ポケモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Glassgreymon",
+    "japanese_query": "メタルグレイモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%A1%E3%82%BF%E3%83%AB%E3%82%B0%E3%83%AC%E3%82%A4%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Handbag",
+    "japanese_query": "ブランド ハンドバッグ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%20%E3%83%8F%E3%83%B3%E3%83%89%E3%83%90%E3%83%83%E3%82%B0/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "LV x",
+    "japanese_query": "ルイヴィトン ポケモンLV.X",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AB%E3%82%A4%E3%83%B4%E3%82%A3%E3%83%88%E3%83%B3%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3LV.X/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh card protect",
+    "japanese_query": "遊戯王 公式 プロテクター スリーブ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E5%85%AC%E5%BC%8F%20%E3%83%97%E3%83%AD%E3%83%86%E3%82%AF%E3%82%BF%E3%83%BC%20%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%96/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Bandai Kid's Pokemon",
+    "japanese_query": "バンダイ ポケモンキッズ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%83%E3%82%BA/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokémon Carddass",
+    "japanese_query": "ポケモン カードダス",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%82%AB%E3%83%BC%E3%83%89%E3%83%80%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "DBZ card",
+    "japanese_query": "ドラゴンボール カードダス",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%E3%82%AB%E3%83%BC%E3%83%89%E3%83%80%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Games",
+    "japanese_query": "ゲームソフト",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B2%E3%83%BC%E3%83%A0%E3%82%BD%E3%83%95%E3%83%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dark Magician",
+    "japanese_query": "ブラック・マジシャン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%BB%E3%83%9E%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Handkerchief",
+    "japanese_query": "ブランド ハンカチ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%96%E3%83%A9%E3%83%B3%E3%83%89%20%E3%83%8F%E3%83%B3%E3%82%AB%E3%83%81/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Nagaba Pokémon",
+    "japanese_query": "長場雄 ポケモン",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%95%B7%E5%A0%B4%E9%9B%84%20%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Vjump",
+    "japanese_query": "Vジャンプ",
+    "buyee_url": "https://buyee.jp/item/search/query/V%E3%82%B8%E3%83%A3%E3%83%B3%E3%83%97/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Sneakers",
+    "japanese_query": "スニーカー 限定",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%B9%E3%83%8B%E3%83%BC%E3%82%AB%E3%83%BC%20%E9%99%90%E5%AE%9A/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Digimon cards",
+    "japanese_query": "デジモンカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Bape",
+    "japanese_query": "A BATHING APE BAPE",
+    "buyee_url": "https://buyee.jp/item/search/query/A%20BATHING%20APE%20BAPE/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Sonic hedgehog",
+    "japanese_query": "ソニック・ザ・ヘッジホッグ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%BD%E3%83%8B%E3%83%83%E3%82%AF%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%98%E3%83%83%E3%82%B8%E3%83%9B%E3%83%83%E3%82%B0/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Naruto card",
+    "japanese_query": "NARUTO カードゲーム",
+    "buyee_url": "https://buyee.jp/item/search/query/NARUTO%20%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Lillie",
+    "japanese_query": "リーリエ SR",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%AA%E3%83%BC%E3%83%AA%E3%82%A8%20SR/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Unopened Yu-Gi-Oh!",
+    "japanese_query": "遊戯王 未開封 ボックス",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E6%9C%AA%E9%96%8B%E5%B0%81%20%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Munch",
+    "japanese_query": "ムンク展",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%A0%E3%83%B3%E3%82%AF%E5%B1%95/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! GB Bonus Card",
+    "japanese_query": "遊戯王 ゲーム特典カード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%82%B2%E3%83%BC%E3%83%A0%E7%89%B9%E5%85%B8%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Magic: The Game",
+    "japanese_query": "マジックザギャザリング MTG",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B6%E3%82%AE%E3%83%A3%E3%82%B6%E3%83%AA%E3%83%B3%E3%82%B0%20MTG/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Black Magician",
+    "japanese_query": "ブラックマジシャン 初期",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9E%E3%82%B8%E3%82%B7%E3%83%A3%E3%83%B3%20%E5%88%9D%E6%9C%9F/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! DM1",
+    "japanese_query": "遊戯王 デュエルモンスターズ 取扱注意",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%83%87%E3%83%A5%E3%82%A8%E3%83%AB%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E5%8F%96%E6%89%B1%E6%B3%A8%E6%84%8F/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Amada Yu-Gi-Oh!",
+    "japanese_query": "アマダ 遊戯王 シール",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%82%A2%E3%83%9E%E3%83%80%20%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%82%B7%E3%83%BC%E3%83%AB/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Digimon Card",
+    "japanese_query": "旧デジモンカード",
+    "buyee_url": "https://buyee.jp/item/search/query/%E6%97%A7%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokémon Kids Cards",
+    "japanese_query": "ポケモンキッズ",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AD%E3%83%83%E3%82%BA/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Toei",
+    "japanese_query": "遊戯王 東映版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E6%9D%B1%E6%98%A0%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Bandai",
+    "japanese_query": "遊戯王 バンダイ版",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20%E3%83%90%E3%83%B3%E3%83%80%E3%82%A4%E7%89%88/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Dungeon",
+    "japanese_query": "遊戯王 DDM",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%81%8A%E6%88%AF%E7%8E%8B%20DDM/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Blue-Eyes White Dragon",
+    "japanese_query": "青眼の白龍",
+    "buyee_url": "https://buyee.jp/item/search/query/%E9%9D%92%E7%9C%BC%E3%81%AE%E7%99%BD%E9%BE%8D/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokémon Card Starter",
+    "japanese_query": "ポケモンカード 初代 スターター",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%20%E5%88%9D%E4%BB%A3%20%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BF%E3%83%BC/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Dragon Ball cards",
+    "japanese_query": "ドラゴンボール  カード 育成",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%AB%20%20%E3%82%AB%E3%83%BC%E3%83%89%20%E8%82%B2%E6%88%90/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Yu-Gi-Oh! Dungeon Dice Monsters",
+    "japanese_query": "ダンジョンダイスモンスターズ フィギュア",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%80%E3%83%B3%E3%82%B8%E3%83%A7%E3%83%B3%E3%83%80%E3%82%A4%E3%82%B9%E3%83%A2%E3%83%B3%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA%20%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  },
+  {
+    "english_label": "Pokemon stickers",
+    "japanese_query": "ポケモン シール烈伝",
+    "buyee_url": "https://buyee.jp/item/search/query/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%20%E3%82%B7%E3%83%BC%E3%83%AB%E7%83%88%E4%BC%9D/?translationType=1",
+    "params": {
+      "translationType": "1"
+    },
+    "priority": "normal"
+  }
+]
